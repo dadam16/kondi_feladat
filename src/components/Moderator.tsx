@@ -31,6 +31,7 @@ function ModeratorOldal() {
 
   return (
     <div className="container mt-4">
+      <h1 className="text-center mb-4">Moderátor</h1>
       <div className="card shadow-sm mb-4">
         <div className="card-header bg-primary text-white">
           <h4 className="mb-0">Felhasználók listája</h4>

@@ -74,7 +74,7 @@ function AdminOldal() {
 
   return (
     <div className="container mt-4">
-      <h1 className="text-center mb-4">Felhasználók kezelése</h1>
+      <h1 className="text-center mb-4">Admin</h1>
 
       <div className="card shadow-sm mb-4">
         <div className="card-header bg-primary text-white">
