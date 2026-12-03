@@ -10,6 +10,7 @@ function AdminOldal() {
   const [felhasznaloTipus, setFelhasznaloTipus] = useState<string>("");
   const [felhasznaloBerletKezdet, setFelhasznaloBerletKezdet] = useState<string>("");
   const [felhasznaloAktiv, setFelhasznaloAktiv] = useState<boolean>(false);
+  const [editId,SetEditId] = useState<string | null>(null)
 
   useEffect(() => {
     const adatokBetoltese = async () => {
@@ -72,6 +73,8 @@ function AdminOldal() {
     }
   }
 
+
+
   return (
     <div className="container mt-4">
       <h1 className="text-center mb-4">Admin</h1>
@@ -117,14 +120,14 @@ function AdminOldal() {
           </div>
         </div>
       </div>
-
+          
       <div className="card shadow-sm mb-4">
         <div className="card-header bg-success text-white">
           <h4 className="mb-0">Új felhasználó felvétele</h4>
         </div>
 
         <div className="card-body">
-          <form onSubmit={felhasznaloFelvetel}>
+          
             <div className="mb-3">
               <label className="form-label">Név:</label>
               <input
@@ -205,11 +208,11 @@ function AdminOldal() {
               <label className="form-check-label">Aktív</label>
             </div>
 
-            <button type="submit" className="btn btn-success w-100">
+            <button onClick={felhasznaloFelvetel} className="btn btn-success w-100">
               Felhasználó felvétele
             </button>
-          </form>
-        </div>
+          
+       </div>
       </div>
     </div>
   );

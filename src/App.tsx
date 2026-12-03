@@ -4,6 +4,7 @@ import AdminOldal from "./components/Admin";
 import ModeratorOldal from "./components/Moderator";
 import FelhasznaloOldal from "./components/Felhasznalo";
 import "bootstrap/dist/css/bootstrap.min.css";
+import UserUpdate from "./components/UserUpadte";
 
 function App() {
   const [oldal, setOldal] = useState("felhasznalo");
@@ -37,6 +38,13 @@ function App() {
             >
               Admin
             </button>
+
+            <button
+              className={`btn ${oldal === "userupdate" ? "btn-light text-primary" : "btn-outline-light"}`}
+              onClick={() => setOldal("userupdate")}
+            >
+              UserUpdate
+            </button>
           </div>
         </div>
       </nav>
@@ -46,6 +54,7 @@ function App() {
           {oldal === "felhasznalo" && <FelhasznaloOldal />}
           {oldal === "moderator" && <ModeratorOldal />}
           {oldal === "admin" && <AdminOldal />}
+          {oldal === "userupdate" && <UserUpdate />}
         </div>
       </main>
     </>

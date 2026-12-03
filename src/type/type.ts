@@ -1,5 +1,5 @@
 export type Felhasznalo ={
-    id:number;
+    id:string;
     name:string;
     age:number;
     tipus:string;

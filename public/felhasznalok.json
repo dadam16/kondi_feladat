@@ -2,7 +2,7 @@
   "felhasznalok": [
     {
       "name": "Nagy János",
-      "age": 28,
+      "age": 32,
       "tipus": "Havi bérlet",
       "tagsagKezdete": "2027-07-12",
       "aktiv": false,
@@ -11,14 +11,14 @@
     {
       "name": "Gipsz Jakab",
       "age": 34,
-      "tipus": "Negyedéves bérlet",
+      "tipus": "Éves bérlet",
       "tagsagKezdete": "2026-11-25",
       "aktiv": true,
       "id": "Jn6DB3yRY5Q"
     },
     {
       "name": "Gép Elek",
-      "age": 18,
+      "age": 22,
       "tipus": "Éves bérlet",
       "tagsagKezdete": "2026-08-07",
       "aktiv": true,
@@ -29,7 +29,7 @@
       "age": 44,
       "tipus": "Havi bérlet",
       "tagsagKezdete": "2026-06-23",
-      "aktiv": false,
+      "aktiv": true,
       "id": "u9njEPEcSNM"
     },
     {
@@ -39,6 +39,14 @@
       "tagsagKezdete": "2025-01-21",
       "aktiv": true,
       "id": "Tae6oOvT3no"
+    },
+    {
+      "name": "Gép Jakab",
+      "age": 32,
+      "tipus": "Negyedéves bérlet",
+      "tagsagKezdete": "2026-10-14",
+      "aktiv": true,
+      "id": "EBwcJrg1rpo"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
